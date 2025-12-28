@@ -12,7 +12,6 @@
 ## Встановлення та запуск
 
 ```bash
-git clone https://github.com/Irynaqq/my-context-app
 cd my-context-app
 npm install
 npm run dev
